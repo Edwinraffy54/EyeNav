@@ -1,0 +1,6 @@
+mediapipe>=0.10.14
+opencv-python>=4.8.0
+numpy>=1.24.0
+PyQt5>=5.15.0
+pyautogui>=0.9.54
+scipy>=1.10.0
