@@ -70,8 +70,8 @@ Everything runs inside a **virtual environment** automatically.
 #### 1. Clone or Download the Project
 
 ```bash
-git clone https://github.com/Edwinraffy54/eyenav.git
-cd eyenav
+git clone https://github.com/your-username/eyenavmob.git
+cd eyenavmob
 ```
 
 #### 2. Create & Activate a Virtual Environment
